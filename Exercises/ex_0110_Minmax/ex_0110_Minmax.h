@@ -8,5 +8,6 @@
 // Local includes
 
 // Function prototypes
+void ex_0110_Minmax(int a, int b, int c, int* min, int* max);
 
-#endif // EX_0110_MINMAX_H
+#endif  // EX_0110_MINMAX_H
