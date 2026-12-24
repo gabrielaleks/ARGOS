@@ -10,5 +10,6 @@
 // Types
 
 // Function prototypes
+void ex_0031_Person(void);
 
 #endif // EX_0031_PERSON_H

@@ -3,11 +3,6 @@
 
 #include <stdio.h>
 
-typedef struct {
-    double real;
-    double imaginary;
-} Complex;
-
 int restOfLineIsBlank(void) {
     int c;
 

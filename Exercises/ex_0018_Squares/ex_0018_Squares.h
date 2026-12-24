@@ -9,5 +9,7 @@
 // Local includes
 
 // Function prototypes
+int ex_0018_Square(int value);
+bool ex_0018_Squares(int value);
 
 #endif // EX_0018_SQUARES_H

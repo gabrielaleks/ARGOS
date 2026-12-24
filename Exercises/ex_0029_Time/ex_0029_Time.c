@@ -6,12 +6,6 @@
 // Local includes
 #include "ex_0029_Time.h"
 
-typedef struct {
-    int hh;
-    int mm;
-    int ss;
-} Time;
-
 Time ex_0029_InitTime(int hours, int minutes, int seconds) {
     Time t = {.hh = hours, .mm = minutes, .ss = seconds};
     return t;
