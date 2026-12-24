@@ -7,3 +7,6 @@
 
 // Function definitions
 // TODO: implement ex_0034_Reset
+void ex_0034_Reset(int* value) {
+    *value = 0;
+}

@@ -8,5 +8,6 @@
 // Local includes
 
 // Function prototypes
+void ex_0034_Reset(int* value);
 
-#endif // EX_0034_RESET_H
+#endif  // EX_0034_RESET_H
