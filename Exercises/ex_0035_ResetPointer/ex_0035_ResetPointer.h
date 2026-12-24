@@ -8,5 +8,6 @@
 // Local includes
 
 // Function prototypes
+void ex_0035_ResetPointer(int** pointer);
 
-#endif // EX_0035_RESETPOINTER_H
+#endif  // EX_0035_RESETPOINTER_H
