@@ -8,5 +8,6 @@
 // Local includes
 
 // Function prototypes
+void ex_0115_ClampInplace(int* value, int min, int max);
 
-#endif // EX_0115_CLAMPINPLACE_H
+#endif  // EX_0115_CLAMPINPLACE_H
