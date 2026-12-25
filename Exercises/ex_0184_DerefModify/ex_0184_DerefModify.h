@@ -8,5 +8,6 @@
 // Local includes
 
 // Function prototypes
+void ex_0184_DerefModify(int* value, int delta);
 
-#endif // EX_0184_DEREFMODIFY_H
+#endif  // EX_0184_DEREFMODIFY_H
