@@ -8,5 +8,6 @@
 // Local includes
 
 // Function prototypes
+int ex_0185_ArraySumPtr(const int* values, int size);
 
-#endif // EX_0185_ARRAYSUMPTR_H
+#endif  // EX_0185_ARRAYSUMPTR_H
