@@ -8,5 +8,6 @@
 // Local includes
 
 // Function prototypes
+int* ex_0186_FindMaxPtr(const int* values, int size);
 
-#endif // EX_0186_FINDMAXPTR_H
+#endif  // EX_0186_FINDMAXPTR_H

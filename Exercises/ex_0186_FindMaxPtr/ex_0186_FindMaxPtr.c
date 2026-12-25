@@ -6,4 +6,14 @@
 #include "ex_0186_FindMaxPtr.h"
 
 // Function definitions
-// TODO: implement ex_0186_FindMaxPtr
+int* ex_0186_FindMaxPtr(const int* values, int size) {
+    int* addrLargest = values;
+
+    for (int* p = values; p < values + size; p++) {
+        if (*p > *addrLargest) {
+            addrLargest = p;
+        }
+    }
+
+    return addrLargest;
+}
