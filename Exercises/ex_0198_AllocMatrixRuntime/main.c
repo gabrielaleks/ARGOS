@@ -7,8 +7,15 @@
 // Local includes
 #include "ex_0198_AllocMatrixRuntime.h"
 
-int main(void)
-{
+int main(void) {
+    int rows = 3;
+    int cols = 4;
 
-  return 0;
+    int* matrix = ex_0198_AllocMatrixRuntime(rows, cols);
+
+    for (int i = 0; i < rows * cols; i++) {
+        printf("%d\n", matrix[i]);
+    }
+
+    return 0;
 }
