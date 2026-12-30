@@ -8,5 +8,6 @@
 // Local includes
 
 // Function prototypes
+int ex_0197_AllocFreeSafe(int** array, int size);
 
-#endif // EX_0197_ALLOCFREESAFE_H
+#endif  // EX_0197_ALLOCFREESAFE_H
