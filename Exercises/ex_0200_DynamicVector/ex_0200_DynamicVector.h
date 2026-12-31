@@ -8,13 +8,13 @@
 // Local includes
 
 // Types
-typedef struct
-{
-  int *data;
-  int size;
-  int capacity;
+typedef struct {
+    int* data;
+    int size;
+    int capacity;
 } Vector;
 
 // Function prototypes
+int ex_0200_DynamicVector(Vector* vector, int value);
 
-#endif // EX_0200_DYNAMICVECTOR_H
+#endif  // EX_0200_DYNAMICVECTOR_H
